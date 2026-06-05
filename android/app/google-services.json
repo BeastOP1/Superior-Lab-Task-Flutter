@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "325087164632",
+    "project_id": "users-310d7",
+    "storage_bucket": "users-310d7.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:325087164632:android:621beb1b8b602c40a0ffad",
+        "android_client_info": {
+          "package_name": "com.example.hassan_farooq_siddiqi"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCJGU_b6JQ79s_i1ZNdMRCr8mrFYQd4c4E"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
